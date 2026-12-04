@@ -8,23 +8,24 @@
 
 ## Структура репозитория
 
-├── models/          # Проект Visual Paradigm (.vpp) и экспорт диаграмм в PNG
+├── models/          # Проект и экспорт диаграмм в PNG
+
 ├── src/uis/         # Исходный код на Java
+
 └── screenshots/     # Скриншоты работы программы по прецедентам
 
 ## UML-модели (`models/`)
 
-- `models/university.vpp` — исходный проект Visual Paradigm
-- `models/use-case.png` — диаграмма прецедентов
-- `models/class.png` — диаграмма классов
+- `models/UseCase.png` — диаграмма прецедентов
+- `models/ClassDiagram1.png` — диаграмма классов
 - `models/sequence.png` — диаграмма последовательностей
 - `models/activity.png` — диаграмма активностей
 
 ### Диаграмма классов
-![Диаграмма классов](models/class.png)
+![Диаграмма классов](models/ClassDiagram1.png)
 
 ### Диаграмма прецедентов
-![Диаграмма прецедентов](models/use-case.png)
+![Диаграмма прецедентов](models/UseCase.png)
 
 ### Диаграмма последовательностей
 ![Диаграмма последовательностей](models/sequence.png)
